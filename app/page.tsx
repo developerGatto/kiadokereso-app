@@ -75,15 +75,14 @@ export default function HomePage() {
             mx-auto
           ">
             <p>
-              Az elmúlt években egyre több szerző keresett meg azzal,
+              Az elmúlt években egyre több szerző panaszkodik arra,
               hogy gyors, olcsó megoldásokat választott – és később
               megbánta.
             </p>
 
             <p>
-              Ez nem egy kiadó bemutatkozó oldala.
-              Hanem egy döntéstámogató felület azoknak,
-              akik komolyan veszik a könyvüket.
+              Kezeld az írást üzleti döntésként, és építsd fel
+              a számodra megfelelő alapokat már a folyamat legelején!
             </p>
           </div>
         </div>
