@@ -1,7 +1,13 @@
-"use client";
-export const dynamic = "force-dynamic";
+import { Suspense } from "react";
+import ResultClient from "./ResultClient";
 
-import { useSearchParams } from "next/navigation";
+export default function Page() {
+  return (
+    <Suspense fallback={<div>Betöltés...</div>}>
+      <ResultClient />
+    </Suspense>
+  );
+}
 
 type ResultType =
   | "traditional"
